@@ -1,7 +1,7 @@
 # Apex
 
-[![CI](https://github.com/HendrikReh/apex/actions/workflows/ci.yml/badge.svg)](https://github.com/HendrikReh/apex/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/version-0.10.1-2ea44f?logo=github)](https://github.com/HendrikReh/apex)
+[![CI](https://github.com/HendrikReh/apex-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/HendrikReh/apex-rag/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-0.10.1-2ea44f?logo=github)](https://github.com/HendrikReh/apex-rag)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.94%2B-orange)](https://www.rust-lang.org/)
 [![Roadmap](https://img.shields.io/badge/Roadmap-Phase%202%20--%20Agent%20Workflows-0a7ea4)](#migration-roadmap)
@@ -67,8 +67,8 @@ Some commercial-only pieces remain out of scope for the open-source project or w
 
 ```bash
 # 1. Clone and enter the repo
-git clone https://github.com/HendrikReh/apex.git
-cd apex
+git clone https://github.com/HendrikReh/apex-rag.git
+cd apex-rag
 
 # 2. Start Postgres + Qdrant
 just up

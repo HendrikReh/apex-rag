@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **IMPORTANT**: For critical security vulnerabilities (e.g., data leakage, authentication bypass, injection attacks), please use [GitHub Private Vulnerability Reporting](https://github.com/HendrikReh/apex/security/advisories/new) instead of this public issue.
+        **IMPORTANT**: For critical security vulnerabilities (e.g., data leakage, authentication bypass, injection attacks), please use [GitHub Private Vulnerability Reporting](https://github.com/HendrikReh/apex-rag/security/advisories/new) instead of this public issue.
 
         Use this template for:
         - Security hardening suggestions

@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-[GitHub Repository](https://github.com/HendrikReh/apex)
+[GitHub Repository](https://github.com/HendrikReh/apex-rag)
 
 ## Mandatory: Beads Issue Gate
 

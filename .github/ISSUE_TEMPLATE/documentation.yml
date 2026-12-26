@@ -54,7 +54,7 @@ body:
       description: Where is the documentation issue?
       placeholder: |
         - File: docs/authentication.md (lines 45-60)
-        - URL: https://github.com/HendrikReh/apex/blob/main/docs/...
+        - URL: https://github.com/HendrikReh/apex-rag/blob/main/docs/...
         - Function: `RetrievalService::search()` in crates/rag-core/src/retrieval.rs
         - Endpoint: POST /search in OpenAPI spec
     validations:

@@ -9,8 +9,8 @@ body:
         Have a question about Apex? We're here to help!
 
         **Tip**: Check these resources first:
-        - [Documentation](https://github.com/HendrikReh/apex/tree/main/docs)
-        - [CLAUDE.md](https://github.com/HendrikReh/apex/blob/main/CLAUDE.md) - System overview
+        - [Documentation](https://github.com/HendrikReh/apex-rag/tree/main/docs)
+        - [CLAUDE.md](https://github.com/HendrikReh/apex-rag/blob/main/CLAUDE.md) - System overview
 
   - type: dropdown
     id: topic
